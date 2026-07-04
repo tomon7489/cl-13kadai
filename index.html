@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ぽかぽか陽気の穏やかな朝</title>
+    <style>
+        /* 1. 全体をくくる箱（位置の基準にする） */
+        .wrapper {
+            position: relative;
+            display: inline-block; /* 画像のサイズに箱を合わせる */
+        }
+
+        /* 背景画像の設定 */
+        .bg-image {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* 2. メッセージ（文字）を左上に重ねる */
+        .message-box {
+            position: absolute;
+            top: 40px;   /* 上からの位置 */
+            left: 40px;  /* 左からの位置 */
+            background-color: rgba(255, 255, 255, 0.8); /* 文字の後ろの半透明な白帯 */
+            padding: 10px 20px;
+            color: #d1345b; /* 文字の色（見本に合わせた赤・ピンク系） */
+            font-size: 24px;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+
+        /* 3. 蝶の画像（共通設定） */
+        .butterfly {
+            position: absolute;
+            width: 80px; /* 蝶の大きさ。ちょうどいいサイズに調整してください */
+            height: auto;
+        }
+
+        /* 各蝶の好きな場所（top と left で調整） */
+        .bf-left {
+            top: 70%;
+            left: 18%;
+        }
+
+        .bf-center {
+            top: 62%;
+            left: 40%;
+        }
+
+        .bf-right {
+            top: 75%;
+            left: 62%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        
+        <img src="bg0.png" alt="背景" class="bg-image">
+        
+        <div class="message-box">
+            ぽかぽか陽気の穏やかな朝<br>
+            花畑では、蝶々がのんびり飛んでいます
+        </div>
+        
+        <img src="butterfly.gif" alt="蝶々" class="butterfly bf-left">
+        <img src="butterfly.gif" alt="蝶々" class="butterfly bf-center">
+        <img src="butterfly.gif" alt="蝶々" class="butterfly bf-right">
+
+    </div>
+
+</body>
+</html>
