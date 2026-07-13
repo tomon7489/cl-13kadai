@@ -1,0 +1,56 @@
+/* 全体の基準サイズを設定 */
+body {
+    position: relative;
+    width: 960px;
+    height: 534px;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* 背景やキャラクターをすべて絶対配置で重ねる */
+.bg, .foo, .butterfly, #message {
+    position: absolute;
+}
+
+/* 背景画像の位置とサイズ */
+.bg {
+    top: 0;
+    left: 0;
+    width: 960px;
+    height: 534px;
+}
+
+/* 重なり順の指定 */
+#back { z-index: 1; }
+.foo { z-index: 2; }
+#front { 
+    z-index: 3; 
+    pointer-events: none; /* ★手前の画像がマウスイベントを邪魔しないようにする設定 */
+}
+.butterfly { z-index: 4; }
+#message { z-index: 5; }
+
+/* 動きをなめらかにする設定 */
+.foo, .butterfly {
+    transition: left 0.3s ease, top 0.3s ease;
+    cursor: pointer;
+}
+
+/* サイズ設定 */
+.butterfly {
+    width: 50px; 
+}
+
+.foo {
+    width: 40px; /* 見えやすいように少しサイズを調整 */
+}
+
+/* メッセージの見た目 */
+#message {
+    top: 20px;
+    left: 20px;
+    color: #d63031;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.5;
+}
